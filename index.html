@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thalita | Illustrator & Graphic Designer</title>
+<meta name="description" content="Portfolio of Thalita, illustrator and graphic designer: chibi art, pixel art, webtoon, comics, UI/UX, character design, 3D isometric, and game assets.">
+<meta name="theme-color" content="#0A0E19">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- 3D viewer (drag to rotate, pinch or scroll to zoom) -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#home" class="logo">Thalita Khairany's Portfolio 2026</a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#about">About</a>
+    <a href="#skills">Software</a>
+    <a href="#experience">Experience</a>
+    <a href="#works">Works</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-card">
+      <i class="st s1">✦</i>
+      <i class="st s2">✦</i>
+      <i class="st s3">✦</i>
+      <i class="st s4">✦</i>
+
+      <h1 class="cutout-title">PORTFOLIO</h1>
+
+      <div class="hero-peek">
+        <svg viewBox="0 0 800 360" class="peek-svg" role="img" aria-label="Thalita illustration in landscape wavy frame">
+          <defs>
+            <!-- Smooth landscape wavy path with rounded lobes on top, bottom, left, and right -->
+            <path id="landscape-wave" d="
+              M 75,38
+              C 120,16 175,54 225,36
+              C 275,18 325,52 380,35
+              C 435,18 485,54 540,36
+              C 595,18 655,50 715,34
+              C 752,24 776,52 764,92
+              C 748,135 778,170 760,215
+              C 744,255 774,292 752,322
+              C 732,346 692,336 645,324
+              C 590,310 535,342 475,326
+              C 415,310 360,342 300,325
+              C 240,308 185,340 125,324
+              C 78,312 44,344 26,314
+              C 12,290 42,248 28,205
+              C 14,162 44,122 28,82
+              C 18,56 42,54 75,38 Z" />
+
+            <clipPath id="landscape-wave-clip">
+              <use href="#landscape-wave" />
+            </clipPath>
+          </defs>
+
+          <!-- Dark frame mask around the wavy window -->
+          <rect x="-40" y="-40" width="880" height="440" fill="rgba(10, 14, 25, 0.72)" />
+
+          <!-- Clear window with your illustration -->
+          <image href="assets/hero-peek.webp" x="15" y="15" width="770" height="330" preserveAspectRatio="xMidYMid slice" clip-path="url(#landscape-wave-clip)" />
+
+          <!-- Clean gold wavy border stroke -->
+          <use href="#landscape-wave" fill="none" stroke="#E5B85D" stroke-width="5" stroke-linejoin="round" />
+        </svg>
+      </div>
+      
+      <p class="hero-sub">| 2D Artist | | Digital Illustrator | | Graphic Designer |</p>
+    </div>
+
+    <p class="lead">I turn stories into clear, engaging visuals through illustration, comics, and design.</p>
+    <a class="btn" href="#works">See my works</a>
+  </section>
+
+  <section id="about" class="wrap">
+    <!-- <h2 class="tape">about me</h2> -->
+    <div class="folder">
+      <div class="top">
+        <!-- ID badge -->
+        <div class="badge-wrap">
+          <div class="badge">
+            <b class="brand">PROFILE</b>
+            <div class="photo"><img src="assets/profile.webp" alt="Portrait of Thalita" onerror="this.remove()"><span>T</span></div>
+          </div>
+          <div class="contact-note">
+            <h3>Contact</h3>
+            <ul>
+              <li><i>✉</i>thalitakhairany@gmail.com</li>
+              <li><i>✆</i>+6285888551277</li>
+              <li><i>@</i>artstreairze</li>
+              <li><i>⌖</i>Jakarta</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Notepad -->
+        <div class="notepad">
+          <span class="hi">Hello, My Name Is...</span>
+          <h3 class="name">Thalita Khairany</h3>
+          <p>Multimedia Technology student specializing in illustration and graphic design. I combine artistic intuition, analytical thinking, and multimedia fundamentals to craft clear, engaging visual narratives.</p>
+          <p>I love comics, character design, and building small worlds, from webtoon pages to isometric rooms and game assets.</p>
+          <div class="stickers"><span class="s-blue">Creative</span><span class="s-gold">Curious</span><span class="s-cream">Meticulous</span></div>
+          <div class="note-row">
+            <a class="yellow-note" href="#contact">Don't forget to contact me!</a>
+            <span class="seal">✦<small>Work with passion</small></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="banner" aria-hidden="true"><div class="track">
+        <span>Illustrator ✩ Graphic Designer ✩ Comic Artist ✩ Illustrator ✩ Graphic Designer ✩ Comic Artist ✩ </span>
+        <span>Illustrator ✩ Graphic Designer ✩ Comic Artist ✩ Illustrator ✩ Graphic Designer ✩ Comic Artist ✩ </span>
+      </div></div>
+
+      <div class="clip">
+        <div class="clip-paper">
+          <h4 class="hl">Education</h4>
+          <div class="edu-row"><em>2024</em><div><b>Politeknik Negeri Media Kreatif</b><small>Multimedia Technology</small></div></div>
+
+          <h4 class="hl">Skill</h4>
+          <div class="skill-stickers"><span class="a">Illustration</span><span class="b">Comic and Webtoon</span><span class="c">Character Design</span><span class="d">UI/UX</span><span class="a">3D Isometric</span><span class="b">Pixel Art</span><span class="c">Graphic Design</span></div>
+
+          <section id="skills">
+            <h4 class="hl">Software</h4>
+            <!-- Logo files go in assets/logos/ (webp or SVG). Without a file, initials show. -->
+            <div class="sw-row">
+              <div class="sw"><div class="logo-tile"><img src="assets/logos/ibispaintx.webp" alt="" onerror="this.remove()"><span>ibis</span></div><b>ibisPaint X</b></div>
+              <div class="sw"><div class="logo-tile"><img src="assets/logos/csp.webp" alt="" onerror="this.remove()"><span>CSP</span></div><b>Clip Studio</b></div>
+              <div class="sw"><div class="logo-tile"><img src="assets/logos/krita.webp" alt="" onerror="this.remove()"><span>Kr</span></div><b>Krita</b></div>
+              <div class="sw"><div class="logo-tile"><img src="assets/logos/figma.webp" alt="" onerror="this.remove()"><span>Fg</span></div><b>Figma</b></div>
+              <div class="sw"><div class="logo-tile"><img src="assets/logos/photoshop.webp" alt="" onerror="this.remove()"><span>Ps</span></div><b>Photoshop</b></div>
+              <div class="sw"><div class="logo-tile"><img src="assets/logos/illustrator.webp" alt="" onerror="this.remove()"><span>Ai</span></div><b>Illustrator</b></div>
+              <div class="sw"><div class="logo-tile"><img src="assets/logos/blender.webp" alt="" onerror="this.remove()"><span>Bl</span></div><b>Blender</b></div>
+              <div class="sw"><div class="logo-tile"><img src="assets/logos/canva.webp" alt="" onerror="this.remove()"><span>Cv</span></div><b>Canva</b></div>
+            </div>
+          </section>
+        </div>
+
+        <section id="experience" class="exp-paper">
+          <h4 class="hl">Experience</h4>
+          <div class="xn y"><b>Comic instruction</b><span>Storyboarding, character design, and digital inking.</span></div>
+          <div class="xn b"><b>Visual curation and quality review</b><span>Keeping visual output consistent and clear.</span></div>
+          <div class="xn w"><b>Creative program planning</b><span>Team collaboration on creative programs.</span></div>
+          <h4 class="hl">Achievement</h4>
+          <div class="xn y"><b>1st place</b><span>Digital Illustration Competition MAX 2026.</span></div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="wrap">
+    <h2 class="tag">Works</h2>
+    <div class="filters">
+      <button class="chip active" data-f="all">All</button>
+      <button class="chip" data-f="illustration">Illustration</button>
+      <button class="chip" data-f="comic">Comic</button>
+      <button class="chip" data-f="design">Design</button>
+      <button class="chip" data-f="media">Application or Website</button>      
+      <button class="chip" data-f="3D">3D</button>
+      <button class="chip" data-f="game">Game</button>
+    </div>
+    <!-- data-media: comma-separated images, looping videos (.webm/.webm) or 3D models (.glb). Several files make a slideshow.
+         data-cover (optional): image or video shown on the card; needed when the first file is a .glb. -->
+    <div class="grid" id="grid">
+      <article class="card" data-cat="illustration" data-title="Chibi Art" data-desc="Chibi art for stickers and keychains." data-media="assets/chibi-1.webp,assets/chibi-2.webp,assets/chibi-3.webp,assets/chibi-4.webp,assets/chibi-5.webp,assets/chibi-6.webp,assets/chibi-7.webp"><h3>Chibi Art</h3><p>Stickers and keychains</p></article>
+      <article class="card" data-cat="illustration" data-title="Poster" data-desc="Winner, 1st place, Digital Illustration Competition MAX 2026." data-media="assets/poster.webp"><h3>Poster</h3><p>1st place, MAX 2026</p></article>
+      <article class="card" data-cat="illustration" data-title="Pixel Art" data-desc="Pixel illustration portraits." data-media="assets/pixel-1.webp,assets/pixel-2.webp"><h3>Pixel Art</h3><p>Pixel illustration</p></article>
+      <article class="card" data-cat="illustration" data-title="Book Cover" data-desc="Book cover design for a romance novel." data-media="assets/book-cover-1.webp"><h3>Book Cover</h3><p>Romance novel illustration</p></article>
+      <article class="card" data-cat="comic" data-title="Webtoon" data-desc="Full series at <a href='https://www.webtoons.com/en/canvas/stellae-scholae/list?title_no=1156278&readingLanguageCode=en' target='_blank' rel='noopener noreferrer'>Stellae Scholae</a>." data-media="assets/webtoon-1.webp"><h3>Webtoon</h3><p>Stellae Scholae</p></article>
+      <article class="card" data-cat="comic" data-title="Comic" data-desc="Full panel at <a href='https://drive.google.com/file/d/1gDmRYiaViotXseRSja8jFqaqlNzesB9C/view?usp=drive_link' target='_blank' rel='noopener noreferrer'>Interpersonal Communication Assignment</a>." data-media="assets/comic-1.webp,assets/comic-2.webp,assets/comic-3.webp"><h3>Comic</h3><p>College assignment</p></article>
+      <article class="card" data-cat="media" data-title="UI/UX Design" data-desc="Wireframe and implementation in Flutter for the Stellaria app." data-media="assets/stellaria.webm,assets/uiux-1.webp,assets/uiux-2.webp,assets/uiux-3.webp"><h3>UI/UX Design</h3><p>Flutter app</p></article>
+      <article class="card" data-cat="media" data-title="AR" data-desc="ALAMAK AR Application with Unity and VuforiaSDK" data-media="assets/ar.webm,"><h3>Augmented Reality</h3><p>ALAMAK AR Application</p></article>
+      <article class="card" data-cat="illustration" data-title="Character Illustration" data-desc="Make character assets for Jakarta Design Connect Competition 2026" data-media="assets/character-1.webp,assets/character-2.webp,assets/character-3.webp,assets/character-4.webp"><h3>Character Illustration</h3><p>Character Assets</p></article>
+      <article class="card" data-cat="design" data-title="Magazine" data-desc="Editorial layout made in Adobe Illustrator." data-media="assets/magazine-1.webp,assets/magazine-2.webp"><h3>Magazine</h3><p>Adobe Illustrator</p></article>
+      <article class="card" data-cat="design" data-title="Instagram Feeds" data-desc="Instagram feed examples for Gantari.id." data-media="assets/feeds-1.webp,assets/feeds-2.webp,assets/feeds-3.webp"><h3>Instagram Feeds</h3><p>Gantari.id</p></article>
+      <article class="card" data-cat="design" data-title="Mascot Design" data-desc="Mascot character for Psychology Fest 2026." data-media="assets/mascot-1.webp,assets/mascot-2.webp,assets/mascot-3.webp,assets/mascot-4.webp"><h3>Mascot Design</h3><p>Psychology Fest 2026</p></article>
+      <article class="card is3d" data-cat="3D" data-title="3D Isometric" data-desc="Isometric rooms modeled in Blender. Drag to rotate, pinch or scroll to zoom." data-cover="assets/isometric-cover.webp" data-media="assets/isometric-1.glb,assets/isometric-2.glb"><h3>3D Isometric</h3><p>Blender, interactive</p></article>
+      <article class="card is3d" data-cat="3D" data-title="3D Product" data-desc="Detergent product modeled in Blender. Drag to rotate, pinch or scroll to zoom." data-cover="assets/deterjen.webp" data-media="assets/deterjen.glb"><h3>3D Product</h3><p>Blender, interactive</p></article>
+      <article class="card" data-cat="game" data-title="Game Production" data-desc="Level 1 gameplay of Kala Tara, with character sprites." data-media="assets/KalaTara.webm,assets/cruxbgdetail.webp,assets/fall.webp,assets/run.webp,assets/idle.webp,assets/jump.webp,"><h3>Game Production</h3><p>Kala Tara, Level 1</p></article>
+    </div>
+  </section>
+
+  <div class="ribbon" aria-hidden="true"><div class="track">
+    <span>Let's work together ✦ Illustration ✦ Comics ✦ Design ✦ Let's work together ✦ Illustration ✦ Comics ✦ Design ✦ </span>
+    <span>Let's work together ✦ Illustration ✦ Comics ✦ Design ✦ Let's work together ✦ Illustration ✦ Comics ✦ Design ✦ </span>
+  </div></div>
+
+  <section id="contact" class="wrap contact">
+    <h2 class="tag">Contact</h2>
+    <div class="board">
+      <div class="pitch">
+        <span class="hand">Got a project in mind?</span>
+        <h3>Let's make something stellar.</h3>
+        <p>Open for illustration, graphic design, comic, character design, and UI projects. Send me a message and I'll reply soon.</p>
+        <a class="btn" href="mailto:thalitakhairany@example.com">Say hello ✉</a>
+      </div>
+      <div class="notes">
+        <a class="sn n1" href="mailto:thalitakhairany@gmail.com" aria-label="Email"><small>Email</small><b>thalitakhairany@gmail.com</b></a>
+        <a class="sn n2" href="https://instagram.com/artstreairze" target="_blank" rel="noopener"><small>Instagram</small><b>@artstreairze</b></a>
+        <a class="sn n3" href="https://behance.net/thalitakhairany" target="_blank" rel="noopener"><small>Behance</small><b>behance.net/thalitakhairany</b></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Thalita</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="modal-box">
+    <button class="close" aria-label="Close">×</button>
+    <div class="slider">
+      <div class="stage" id="stage"></div>
+      <button class="arrow prev" aria-label="Previous">‹</button>
+      <button class="arrow next" aria-label="Next">›</button>
+    </div>
+    <div class="dots" id="dots"></div>
+    <h3 id="m-title"></h3>
+    <p id="m-desc"></p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

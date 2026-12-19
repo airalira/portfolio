@@ -1,0 +1,6 @@
+/cleanup-originals.js
+/node_modules
+/optimize-assets.js
+/package-lock.json
+/package.json
+/vercel.json
